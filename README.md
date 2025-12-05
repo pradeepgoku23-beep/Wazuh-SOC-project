@@ -1,12 +1,12 @@
-Wazuh SIEM Home Lab for SOC Analyst – Windows + Sysmon + Attack Simulation
+**Wazuh SIEM Home Lab for SOC Analyst – Windows + Sysmon + Attack Simulation**
 
-This project demonstrates a complete SOC Analyst workflow using a home lab built with Wazuh, Windows Sysmon, and Kali Linux.
-It includes log collection, threat detection, alert analysis, and attack simulation to replicate real-world SOC operations.
+**This project demonstrates a complete SOC Analyst workflow using a home lab built with Wazuh, Windows Sysmon, and Kali Linux.
+It includes log collection, threat detection, alert analysis, and attack simulation to replicate real-world SOC operations.**
 
 
 ---
 
-🚀 1. Project Overview
+🚀 **1. Project Overview**
 
 This project shows how a SOC analyst:
 
@@ -225,5 +225,6 @@ Reviewed all dashboards
 Verified agent active + logs flowing
 
 Ensured all Sysmon detections mapped
+
 
 Collected screenshots for documentation
